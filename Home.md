@@ -7,6 +7,8 @@ This tool also comes with a feature to solve issues themselves so that users don
 We are gradually adding features to this tool.
  
 ![](https://github.com/laeeqhumam/SupportOne/blob/main/Screenshot1.png)
+
+For now, users can use to kill the process which is consuming highest RAM / CPU.
 ![](https://github.com/laeeqhumam/SupportOne/blob/main/Screenshot2.png)
 
 For suggestions, feel free to write us at lh@bitsystechnologies.com.
