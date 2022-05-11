@@ -1,3 +1,12 @@
 Welcome to the SupportOne wiki!
 
-This tool is free to use with & without customization. 
+This gorgeous tool is free to use with & without customization. It's a great solution for any company that has Helpdesk and employees need to get support from Helpdesk / ServiceDesk. 
+The information is available in a giffy. 
+
+This tool also comes with a feature to solve issues themselves so that users don't have to waste time waiting on hold with Helpdesk.
+We are gradually adding features to this tool.
+ 
+![](https://github.com/laeeqhumam/SupportOne/blob/main/Screenshot1.png)
+![](https://github.com/laeeqhumam/SupportOne/blob/main/Screenshot2.png)
+
+For suggestions, feel free to write us at lh@bitsystechnologies.com.
