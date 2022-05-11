@@ -11,4 +11,8 @@ We are gradually adding features to this tool.
 For now, users can use to kill the process which is consuming highest RAM / CPU.
 ![](https://github.com/laeeqhumam/SupportOne/blob/main/Screenshot2.png)
 
-For suggestions, feel free to write us at lh@bitsystechnologies.com.
+For suggestions, feel free to write us at lh@bitsystechnologies.com
+
+The latest is available to install here:
+[SupportOne.exe.zip](https://github.com/laeeqhumam/SupportOne/files/8665668/SupportOne.exe.zip)
+.
